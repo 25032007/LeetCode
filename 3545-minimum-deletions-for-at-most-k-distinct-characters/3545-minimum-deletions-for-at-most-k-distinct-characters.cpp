@@ -1,7 +1,6 @@
 class Solution {
 public:
     int minDeletion(string s, int k) {
-        int n = s.size();
         unordered_map<char, int> mp;
 
         for(char c: s){
