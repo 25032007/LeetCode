@@ -76,6 +76,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2104-sum-of-subarray-ranges](https://github.com/25032007/LeetCode/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2215-find-the-difference-of-two-arrays](https://github.com/25032007/LeetCode/tree/main/2215-find-the-difference-of-two-arrays/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/25032007/LeetCode/tree/main/2295-replace-elements-in-an-array/) | Medium |
+| [2433-find-the-original-array-of-prefix-xor](https://github.com/25032007/LeetCode/tree/main/2433-find-the-original-array-of-prefix-xor/) | Medium |
 | [2517-maximum-tastiness-of-candy-basket](https://github.com/25032007/LeetCode/tree/main/2517-maximum-tastiness-of-candy-basket/) | Medium |
 | [2563-count-the-number-of-fair-pairs](https://github.com/25032007/LeetCode/tree/main/2563-count-the-number-of-fair-pairs/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/25032007/LeetCode/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
@@ -328,6 +329,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0338-counting-bits](https://github.com/25032007/LeetCode/tree/main/0338-counting-bits/) | Easy |
 | [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/25032007/LeetCode/tree/main/1318-minimum-flips-to-make-a-or-b-equal-to-c/) | Medium |
 | [1486-xor-operation-in-an-array](https://github.com/25032007/LeetCode/tree/main/1486-xor-operation-in-an-array/) | Easy |
+| [2433-find-the-original-array-of-prefix-xor](https://github.com/25032007/LeetCode/tree/main/2433-find-the-original-array-of-prefix-xor/) | Medium |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/25032007/LeetCode/tree/main/3644-maximum-k-to-sort-a-permutation/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
