@@ -80,6 +80,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2215-find-the-difference-of-two-arrays](https://github.com/25032007/LeetCode/tree/main/2215-find-the-difference-of-two-arrays/) | Easy |
 | [2275-largest-combination-with-bitwise-and-greater-than-zero](https://github.com/25032007/LeetCode/tree/main/2275-largest-combination-with-bitwise-and-greater-than-zero/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/25032007/LeetCode/tree/main/2295-replace-elements-in-an-array/) | Medium |
+| [2425-bitwise-xor-of-all-pairings](https://github.com/25032007/LeetCode/tree/main/2425-bitwise-xor-of-all-pairings/) | Medium |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/25032007/LeetCode/tree/main/2433-find-the-original-array-of-prefix-xor/) | Medium |
 | [2517-maximum-tastiness-of-candy-basket](https://github.com/25032007/LeetCode/tree/main/2517-maximum-tastiness-of-candy-basket/) | Medium |
 | [2563-count-the-number-of-fair-pairs](https://github.com/25032007/LeetCode/tree/main/2563-count-the-number-of-fair-pairs/) | Medium |
@@ -359,6 +360,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1486-xor-operation-in-an-array](https://github.com/25032007/LeetCode/tree/main/1486-xor-operation-in-an-array/) | Easy |
 | [1680-concatenation-of-consecutive-binary-numbers](https://github.com/25032007/LeetCode/tree/main/1680-concatenation-of-consecutive-binary-numbers/) | Medium |
 | [2275-largest-combination-with-bitwise-and-greater-than-zero](https://github.com/25032007/LeetCode/tree/main/2275-largest-combination-with-bitwise-and-greater-than-zero/) | Medium |
+| [2425-bitwise-xor-of-all-pairings](https://github.com/25032007/LeetCode/tree/main/2425-bitwise-xor-of-all-pairings/) | Medium |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/25032007/LeetCode/tree/main/2433-find-the-original-array-of-prefix-xor/) | Medium |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/25032007/LeetCode/tree/main/3644-maximum-k-to-sort-a-permutation/) | Medium |
 ## Greedy
@@ -759,6 +761,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0319-bulb-switcher](https://github.com/25032007/LeetCode/tree/main/0319-bulb-switcher/) | Medium |
+| [2425-bitwise-xor-of-all-pairings](https://github.com/25032007/LeetCode/tree/main/2425-bitwise-xor-of-all-pairings/) | Medium |
 ## Rolling Hash
 | Problem Name | Difficulty |
 | ------- | ------- |
