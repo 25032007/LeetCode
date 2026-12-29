@@ -11,7 +11,7 @@ public:
             prefix[i] = arr[i-1] ^ prefix[i-1];
         }
 
-        for(int i=0; i<n; i++){
+        for(int i=0; i<=n; i++){
             for(int k=i+1; k<=n; k++){
                 if(prefix[i] == prefix[k]){
                     ans += k-i-1;
